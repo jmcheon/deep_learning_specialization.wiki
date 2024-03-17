@@ -1,4 +1,4 @@
-### Table of Contents
+# Table of Contents
   - [week1 - Introduction to Deep Learning](#week1---introduction-to-deep-learning)
   - [week2 -  Basics of Neural Network programming](#week2---basics-of-neural-network-programming)
   - [week3 - One hidden layer Neural Networks](#week3---one-hidden-layer-neural-networks)
