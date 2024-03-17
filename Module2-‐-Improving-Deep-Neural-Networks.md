@@ -1,6 +1,4 @@
-# Module2 - Improving Deep Neural Networks: Hyperparameter tuning, Regularization and Optimization
-
-### Table of Contents
+# Table of Contents
 
   - [week1 - Practical Aspects of Deep Learning](#week1---practical-aspects-of-deep-learning)
   - [week2 - Optimization Algorithms](#week2---optimization-algorithms)
