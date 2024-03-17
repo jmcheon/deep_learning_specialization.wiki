@@ -1,5 +1,3 @@
-# Module1 - Neural Networks and Deep Learning
-
 ### Table of Contents
   - [week1 - Introduction to Deep Learning](#week1---introduction-to-deep-learning)
   - [week2 -  Basics of Neural Network programming](#week2---basics-of-neural-network-programming)
