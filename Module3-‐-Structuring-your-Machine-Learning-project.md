@@ -1,8 +1,6 @@
 # Module3 - Structuring your Machine Learning project
 
 ### Table of Contents
-
-- [Curriculum](#curriculum)
   - [week1 - ML Strategy](#week1---ml-strategy)
   - [week2 - ML Strategy](#week2---ml-strategy)
 <br/>
